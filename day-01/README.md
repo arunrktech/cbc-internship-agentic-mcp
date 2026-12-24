@@ -1,10 +1,10 @@
 # Day 1: The agent loop
 
-What I built: ...
+What I built: A small agent that answers stock questions for Anna Bakery using a think, act, observe loop and one tool, check_stock.
 
-What it printed: ...
+What it printed: Plum cake is in stock (8 at Rs 160 each), Milk bun is out of stock, and Pizza is not sold there. 3 goals in 6 steps.
 
-What I learned: ...
+What I learned: Each goal needs 2 steps, one to call the tool and one to finish. With max_steps=1 the agent looks up the stock but runs out of steps before it can answer, so all 3 goals return "Stopped: too many steps."
 
 ![output](output_day1.png)
 
